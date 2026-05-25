@@ -1,0 +1,36 @@
+# ─── Web Framework ───────────────────────────────────────────────
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# ─── Database / ORM ──────────────────────────────────────────────
+sqlalchemy==2.0.30
+aiosqlite==0.20.0
+alembic==1.13.1
+
+# ─── Auth / Security ─────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.3
+
+# ─── Config ──────────────────────────────────────────────────────
+pydantic==2.7.1
+pydantic-settings==2.2.1
+python-dotenv==1.0.1
+
+# ─── AI / NLP ────────────────────────────────────────────────────
+sentence-transformers==2.7.0
+spacy==3.7.4
+torch==2.3.0
+numpy==1.26.4
+scikit-learn==1.4.2
+
+# ─── PDF / File Handling + OCR ────────────────────────────────────
+pymupdf==1.24.3
+easyocr>=1.7.0
+Pillow>=10.0.0
+google-genai>=1.0.0
+
+# ─── Utilities ───────────────────────────────────────────────────
+httpx==0.27.0
+python-slugify==8.0.4
